@@ -1,0 +1,92 @@
+[
+  {
+    "id": "qa_race_000",
+    "text": "When is the Australian Grand Prix?",
+    "type": "temporal",
+    "language": "en",
+    "ground_truth": "2025-03-16",
+    "metadata": {
+      "category": "calendar"
+    }
+  },
+  {
+    "id": "qa_race_001",
+    "text": "When is the Chinese Grand Prix?",
+    "type": "temporal",
+    "language": "en",
+    "ground_truth": "2025-03-23",
+    "metadata": {
+      "category": "calendar"
+    }
+  },
+  {
+    "id": "qa_race_002",
+    "text": "When is the Japanese Grand Prix?",
+    "type": "temporal",
+    "language": "en",
+    "ground_truth": "2025-04-06",
+    "metadata": {
+      "category": "calendar"
+    }
+  },
+  {
+    "id": "qa_race_003",
+    "text": "When is the Bahrain Grand Prix?",
+    "type": "temporal",
+    "language": "en",
+    "ground_truth": "2025-04-13",
+    "metadata": {
+      "category": "calendar"
+    }
+  },
+  {
+    "id": "qa_race_004",
+    "text": "When is the Saudi Arabian Grand Prix?",
+    "type": "temporal",
+    "language": "en",
+    "ground_truth": "2025-04-20",
+    "metadata": {
+      "category": "calendar"
+    }
+  },
+  {
+    "id": "qa_track_000",
+    "text": "How long is the Jeddah Corniche Circuit?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "6.174 km",
+    "metadata": {
+      "category": "track_info"
+    }
+  },
+  {
+    "id": "qa_track_001",
+    "text": "How long is the Bahrain International Circuit?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "5.412 km",
+    "metadata": {
+      "category": "track_info"
+    }
+  },
+  {
+    "id": "qa_track_002",
+    "text": "How long is the Yas Marina Circuit?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "5.281 km",
+    "metadata": {
+      "category": "track_info"
+    }
+  },
+  {
+    "id": "qa_track_003",
+    "text": "How long is the Circuit de Monaco?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "3.337 km",
+    "metadata": {
+      "category": "track_info"
+    }
+  }
+]

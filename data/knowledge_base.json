@@ -1,0 +1,459 @@
+{
+  "passages": [
+    {
+      "source": "fastf1_log",
+      "content": "Hamilton pitted for medium tires on lap 30 due to tyre temps rising rapidly.",
+      "score": 0.8,
+      "metadata": {}
+    },
+    {
+      "source": "telemetry",
+      "content": "The average lap time increased by 0.8s after lap 28 for car 44.",
+      "score": 0.8,
+      "metadata": {}
+    },
+    {
+      "source": "news",
+      "content": "Pit stop strategies varied across teams based on tyre compounds.",
+      "score": 0.8,
+      "metadata": {}
+    },
+    {
+      "source": "drivers_database",
+      "content": "Lewis Hamilton (#44, HAM) drives for Mercedes and represents United Kingdom.",
+      "score": 0.95,
+      "metadata": {
+        "number": 44,
+        "code": "HAM",
+        "name": "Lewis Hamilton",
+        "team": "Mercedes",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "source": "drivers_database",
+      "content": "Max Verstappen (#1, VER) drives for Red Bull Racing and represents Netherlands.",
+      "score": 0.95,
+      "metadata": {
+        "number": 1,
+        "code": "VER",
+        "name": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "country": "Netherlands"
+      }
+    },
+    {
+      "source": "drivers_database",
+      "content": "Charles Leclerc (#16, LEC) drives for Ferrari and represents Monaco.",
+      "score": 0.95,
+      "metadata": {
+        "number": 16,
+        "code": "LEC",
+        "name": "Charles Leclerc",
+        "team": "Ferrari",
+        "country": "Monaco"
+      }
+    },
+    {
+      "source": "drivers_database",
+      "content": "Sergio Pérez (#11, PER) drives for Red Bull Racing and represents Mexico.",
+      "score": 0.95,
+      "metadata": {
+        "number": 11,
+        "code": "PER",
+        "name": "Sergio Pérez",
+        "team": "Red Bull Racing",
+        "country": "Mexico"
+      }
+    },
+    {
+      "source": "drivers_database",
+      "content": "George Russell (#63, RUS) drives for Mercedes and represents United Kingdom.",
+      "score": 0.95,
+      "metadata": {
+        "number": 63,
+        "code": "RUS",
+        "name": "George Russell",
+        "team": "Mercedes",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "source": "tracks_database",
+      "content": "The Jeddah Corniche Circuit in Jeddah, Saudi Arabia hosts the Saudi Arabian Grand Prix. The circuit is 6.174 km long with 50 laps.",
+      "score": 0.95,
+      "metadata": {
+        "name": "Jeddah Corniche Circuit",
+        "grand_prix": "Saudi Arabian Grand Prix",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "length_km": 6.174,
+        "laps": 50
+      }
+    },
+    {
+      "source": "tracks_database",
+      "content": "The Bahrain International Circuit in Sakhir, Bahrain hosts the Bahrain Grand Prix. The circuit is 5.412 km long with 57 laps.",
+      "score": 0.95,
+      "metadata": {
+        "name": "Bahrain International Circuit",
+        "grand_prix": "Bahrain Grand Prix",
+        "city": "Sakhir",
+        "country": "Bahrain",
+        "length_km": 5.412,
+        "laps": 57
+      }
+    },
+    {
+      "source": "tracks_database",
+      "content": "The Yas Marina Circuit in Abu Dhabi, United Arab Emirates hosts the Abu Dhabi Grand Prix. The circuit is 5.281 km long with 58 laps.",
+      "score": 0.95,
+      "metadata": {
+        "name": "Yas Marina Circuit",
+        "grand_prix": "Abu Dhabi Grand Prix",
+        "city": "Abu Dhabi",
+        "country": "United Arab Emirates",
+        "length_km": 5.281,
+        "laps": 58
+      }
+    },
+    {
+      "source": "tracks_database",
+      "content": "The Circuit de Monaco in Monaco, Monaco hosts the Monaco Grand Prix. The circuit is 3.337 km long with 78 laps.",
+      "score": 0.95,
+      "metadata": {
+        "name": "Circuit de Monaco",
+        "grand_prix": "Monaco Grand Prix",
+        "city": "Monaco",
+        "country": "Monaco",
+        "length_km": 3.337,
+        "laps": 78
+      }
+    }
+  ],
+  "calendar": [
+    {
+      "source": "race_calendar",
+      "content": "Australian Grand Prix is scheduled for 2025-03-16 at Albert Park Circuit, Melbourne, Australia.",
+      "score": 0.95,
+      "metadata": {
+        "round": 1,
+        "name": "Australian Grand Prix",
+        "date": "2025-03-16",
+        "location": "Albert Park Circuit",
+        "city": "Melbourne",
+        "country": "Australia"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Chinese Grand Prix is scheduled for 2025-03-23 at Shanghai International Circuit, Shanghai, China.",
+      "score": 0.95,
+      "metadata": {
+        "round": 2,
+        "name": "Chinese Grand Prix",
+        "date": "2025-03-23",
+        "location": "Shanghai International Circuit",
+        "city": "Shanghai",
+        "country": "China"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Japanese Grand Prix is scheduled for 2025-04-06 at Suzuka International Racing Course, Suzuka, Japan.",
+      "score": 0.95,
+      "metadata": {
+        "round": 3,
+        "name": "Japanese Grand Prix",
+        "date": "2025-04-06",
+        "location": "Suzuka International Racing Course",
+        "city": "Suzuka",
+        "country": "Japan"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Bahrain Grand Prix is scheduled for 2025-04-13 at Bahrain International Circuit, Sakhir, Bahrain.",
+      "score": 0.95,
+      "metadata": {
+        "round": 4,
+        "name": "Bahrain Grand Prix",
+        "date": "2025-04-13",
+        "location": "Bahrain International Circuit",
+        "city": "Sakhir",
+        "country": "Bahrain"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Saudi Arabian Grand Prix is scheduled for 2025-04-20 at Jeddah Corniche Circuit, Jeddah, Saudi Arabia.",
+      "score": 0.95,
+      "metadata": {
+        "round": 5,
+        "name": "Saudi Arabian Grand Prix",
+        "date": "2025-04-20",
+        "location": "Jeddah Corniche Circuit",
+        "city": "Jeddah",
+        "country": "Saudi Arabia"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Miami Grand Prix is scheduled for 2025-05-04 at Miami International Autodrome, Miami, United States.",
+      "score": 0.95,
+      "metadata": {
+        "round": 6,
+        "name": "Miami Grand Prix",
+        "date": "2025-05-04",
+        "location": "Miami International Autodrome",
+        "city": "Miami",
+        "country": "United States"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Emilia-Romagna Grand Prix is scheduled for 2025-05-18 at Imola Circuit, Imola, Italy.",
+      "score": 0.95,
+      "metadata": {
+        "round": 7,
+        "name": "Emilia-Romagna Grand Prix",
+        "date": "2025-05-18",
+        "location": "Imola Circuit",
+        "city": "Imola",
+        "country": "Italy"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Monaco Grand Prix is scheduled for 2025-05-25 at Circuit de Monaco, Monaco, Monaco.",
+      "score": 0.95,
+      "metadata": {
+        "round": 8,
+        "name": "Monaco Grand Prix",
+        "date": "2025-05-25",
+        "location": "Circuit de Monaco",
+        "city": "Monaco",
+        "country": "Monaco"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Spanish Grand Prix is scheduled for 2025-06-01 at Circuit de Barcelona-Catalunya, Barcelona, Spain.",
+      "score": 0.95,
+      "metadata": {
+        "round": 9,
+        "name": "Spanish Grand Prix",
+        "date": "2025-06-01",
+        "location": "Circuit de Barcelona-Catalunya",
+        "city": "Barcelona",
+        "country": "Spain"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Canadian Grand Prix is scheduled for 2025-06-15 at Circuit Gilles Villeneuve, Montreal, Canada.",
+      "score": 0.95,
+      "metadata": {
+        "round": 10,
+        "name": "Canadian Grand Prix",
+        "date": "2025-06-15",
+        "location": "Circuit Gilles Villeneuve",
+        "city": "Montreal",
+        "country": "Canada"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Austrian Grand Prix is scheduled for 2025-06-29 at Red Bull Ring, Spielberg, Austria.",
+      "score": 0.95,
+      "metadata": {
+        "round": 11,
+        "name": "Austrian Grand Prix",
+        "date": "2025-06-29",
+        "location": "Red Bull Ring",
+        "city": "Spielberg",
+        "country": "Austria"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "British Grand Prix is scheduled for 2025-07-06 at Silverstone Circuit, Silverstone, United Kingdom.",
+      "score": 0.95,
+      "metadata": {
+        "round": 12,
+        "name": "British Grand Prix",
+        "date": "2025-07-06",
+        "location": "Silverstone Circuit",
+        "city": "Silverstone",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Belgian Grand Prix is scheduled for 2025-07-27 at Circuit de Spa-Francorchamps, Stavelot, Belgium.",
+      "score": 0.95,
+      "metadata": {
+        "round": 13,
+        "name": "Belgian Grand Prix",
+        "date": "2025-07-27",
+        "location": "Circuit de Spa-Francorchamps",
+        "city": "Stavelot",
+        "country": "Belgium"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Hungarian Grand Prix is scheduled for 2025-08-03 at Hungaroring, Mogyoród, Hungary.",
+      "score": 0.95,
+      "metadata": {
+        "round": 14,
+        "name": "Hungarian Grand Prix",
+        "date": "2025-08-03",
+        "location": "Hungaroring",
+        "city": "Mogyoród",
+        "country": "Hungary"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Dutch Grand Prix is scheduled for 2025-08-31 at Circuit Zandvoort, Zandvoort, Netherlands.",
+      "score": 0.95,
+      "metadata": {
+        "round": 15,
+        "name": "Dutch Grand Prix",
+        "date": "2025-08-31",
+        "location": "Circuit Zandvoort",
+        "city": "Zandvoort",
+        "country": "Netherlands"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Italian Grand Prix is scheduled for 2025-09-07 at Monza Circuit, Monza, Italy.",
+      "score": 0.95,
+      "metadata": {
+        "round": 16,
+        "name": "Italian Grand Prix",
+        "date": "2025-09-07",
+        "location": "Monza Circuit",
+        "city": "Monza",
+        "country": "Italy"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Azerbaijan Grand Prix is scheduled for 2025-09-21 at Baku City Circuit, Baku, Azerbaijan.",
+      "score": 0.95,
+      "metadata": {
+        "round": 17,
+        "name": "Azerbaijan Grand Prix",
+        "date": "2025-09-21",
+        "location": "Baku City Circuit",
+        "city": "Baku",
+        "country": "Azerbaijan"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Singapore Grand Prix is scheduled for 2025-10-05 at Marina Bay Street Circuit, Singapore, Singapore.",
+      "score": 0.95,
+      "metadata": {
+        "round": 18,
+        "name": "Singapore Grand Prix",
+        "date": "2025-10-05",
+        "location": "Marina Bay Street Circuit",
+        "city": "Singapore",
+        "country": "Singapore"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "United States Grand Prix is scheduled for 2025-10-19 at Circuit of The Americas, Austin, United States.",
+      "score": 0.95,
+      "metadata": {
+        "round": 19,
+        "name": "United States Grand Prix",
+        "date": "2025-10-19",
+        "location": "Circuit of The Americas",
+        "city": "Austin",
+        "country": "United States"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Mexico City Grand Prix is scheduled for 2025-10-26 at Autódromo Hermanos Rodríguez, Mexico City, Mexico.",
+      "score": 0.95,
+      "metadata": {
+        "round": 20,
+        "name": "Mexico City Grand Prix",
+        "date": "2025-10-26",
+        "location": "Autódromo Hermanos Rodríguez",
+        "city": "Mexico City",
+        "country": "Mexico"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "São Paulo Grand Prix is scheduled for 2025-11-09 at Interlagos Circuit, São Paulo, Brazil.",
+      "score": 0.95,
+      "metadata": {
+        "round": 21,
+        "name": "São Paulo Grand Prix",
+        "date": "2025-11-09",
+        "location": "Interlagos Circuit",
+        "city": "São Paulo",
+        "country": "Brazil"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Las Vegas Grand Prix is scheduled for 2025-11-22 at Las Vegas Strip Circuit, Las Vegas, United States.",
+      "score": 0.95,
+      "metadata": {
+        "round": 22,
+        "name": "Las Vegas Grand Prix",
+        "date": "2025-11-22",
+        "location": "Las Vegas Strip Circuit",
+        "city": "Las Vegas",
+        "country": "United States"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Qatar Grand Prix is scheduled for 2025-11-30 at Lusail International Circuit, Lusail, Qatar.",
+      "score": 0.95,
+      "metadata": {
+        "round": 23,
+        "name": "Qatar Grand Prix",
+        "date": "2025-11-30",
+        "location": "Lusail International Circuit",
+        "city": "Lusail",
+        "country": "Qatar"
+      }
+    },
+    {
+      "source": "race_calendar",
+      "content": "Abu Dhabi Grand Prix is scheduled for 2025-12-07 at Yas Marina Circuit, Abu Dhabi, United Arab Emirates.",
+      "score": 0.95,
+      "metadata": {
+        "round": 24,
+        "name": "Abu Dhabi Grand Prix",
+        "date": "2025-12-07",
+        "location": "Yas Marina Circuit",
+        "city": "Abu Dhabi",
+        "country": "United Arab Emirates"
+      }
+    }
+  ],
+  "telemetry": [
+    {
+      "source": "telemetry_system",
+      "content": "Tyre temps rising quickly at lap 29-30",
+      "score": 0.9,
+      "metadata": {
+        "driver_id": "44",
+        "lap": 30
+      }
+    }
+  ]
+}

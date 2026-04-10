@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ar_sent_005",
+    "text": "احب سباقات الفورمولا 1 خصوصاً لما يكون في منافسة قوية على المركز الأول.",
+    "sentiment": "positive",
+    "dialect": "gulf",
+    "code_switched": "monolingual",
+    "sarcastic": false,
+    "metadata": {
+      "source": "f1_labeled_comments",
+      "annotator_confidence": 1.0
+    }
+  },
+  {
+    "id": "ar_sent_006",
+    "text": "انبهرت من استراتيجية تبديل الإطارات اليوم، كانت حركة ذكية جداً.",
+    "sentiment": "positive",
+    "dialect": "msa",
+    "code_switched": "monolingual",
+    "sarcastic": false,
+    "metadata": {
+      "source": "f1_labeled_comments",
+      "annotator_confidence": 1.0
+    }
+  },
+  {
+    "id": "ar_sent_015",
+    "text": "آخر سباق كان ممل جداً، ما في تجاوزات ولا أي إثارة.",
+    "sentiment": "negative",
+    "dialect": "msa",
+    "code_switched": "monolingual",
+    "sarcastic": false,
+    "metadata": {
+      "source": "f1_labeled_comments",
+      "annotator_confidence": 1.0
+    }
+  },
+  {
+    "id": "ar_sent_016",
+    "text": "أخطاء الفريق في تغيير الإطارات خربت السباق بالكامل.",
+    "sentiment": "negative",
+    "dialect": "mixed",
+    "code_switched": "monolingual",
+    "sarcastic": false,
+    "metadata": {
+      "source": "f1_labeled_comments",
+      "annotator_confidence": 1.0
+    }
+  },
+  {
+    "id": "ar_sent_025",
+    "text": "السباق كان عادي، مو سيء جداً ولا ممتاز، مجرد سباق متوسط.",
+    "sentiment": "neutral",
+    "dialect": "msa",
+    "code_switched": "monolingual",
+    "sarcastic": false,
+    "metadata": {
+      "source": "f1_labeled_comments",
+      "annotator_confidence": 1.0
+    }
+  },
+  {
+    "id": "ar_sent_026",
+    "text": "انتهى السباق بدون حوادث كبيرة ومعظم الفرق استخدمت نفس الاستراتيجية.",
+    "sentiment": "neutral",
+    "dialect": "mixed",
+    "code_switched": "monolingual",
+    "sarcastic": false,
+    "metadata": {
+      "source": "f1_labeled_comments",
+      "annotator_confidence": 1.0
+    }
+  }
+]

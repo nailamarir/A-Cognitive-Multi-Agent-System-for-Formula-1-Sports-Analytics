@@ -1,0 +1,382 @@
+[
+  {
+    "id": "sentiment_000",
+    "text": "I love this F1 season, the battles are amazing!",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_001",
+    "text": "Max’s last overtake was incredible, what a driver!",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_002",
+    "text": "The strategy from Ferrari today was really smart and exciting.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_003",
+    "text": "I’m so happy with McLaren’s performance this weekend.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_004",
+    "text": "The race was full of action, safety cars and overtakes, I enjoyed every lap.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_005",
+    "text": "احب سباقات الفورمولا 1 خصوصاً لما يكون في منافسة قوية على المركز الأول.",
+    "type": "sentiment",
+    "language": "ar",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_006",
+    "text": "انبهرت من استراتيجية تبديل الإطارات اليوم، كانت حركة ذكية جداً.",
+    "type": "sentiment",
+    "language": "ar",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_007",
+    "text": "The new circuit layout looks fun and I’m excited for the next race.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_008",
+    "text": "Great job from the team, the pit stops were fast and clean.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_009",
+    "text": "I really love F1, it’s the only sport I never miss on weekends.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "positive",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_010",
+    "text": "The last race was boring, nothing really happened.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_011",
+    "text": "I’m disappointed with the constant team mistakes in strategy.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_012",
+    "text": "The car pace was terrible today, no overtakes and no fight.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_013",
+    "text": "Too many penalties and rules ruined the race for me.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_014",
+    "text": "I hate how predictable the podium has become this season.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_015",
+    "text": "آخر سباق كان ممل جداً، ما في تجاوزات ولا أي إثارة.",
+    "type": "sentiment",
+    "language": "ar",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_016",
+    "text": "أخطاء الفريق في تغيير الإطارات خربت السباق بالكامل.",
+    "type": "sentiment",
+    "language": "ar",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_017",
+    "text": "The DRS train made the race feel very slow and frustrating.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_018",
+    "text": "Fans waited all weekend and the race ended with no real action.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_019",
+    "text": "I’m tired of the same mistakes every weekend, it’s frustrating to watch.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "negative",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_020",
+    "text": "Max started from pole and finished first, it was a normal race.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_021",
+    "text": "The race had one safety car and a few pit stops, nothing special happened.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_022",
+    "text": "Today’s Grand Prix was okay, not the best and not the worst.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_023",
+    "text": "Both drivers finished in the points with a standard strategy.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_024",
+    "text": "The weather was stable and most teams followed a one-stop strategy.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_025",
+    "text": "السباق كان عادي، مو سيء جداً ولا ممتاز، مجرد سباق متوسط.",
+    "type": "sentiment",
+    "language": "ar",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_026",
+    "text": "انتهى السباق بدون حوادث كبيرة ومعظم الفرق استخدمت نفس الاستراتيجية.",
+    "type": "sentiment",
+    "language": "ar",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_027",
+    "text": "Qualifying was straightforward and the grid stayed similar in the race.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_028",
+    "text": "The midfield battle was fine but nothing shocking or surprising.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "sentiment_029",
+    "text": "It felt like a standard F1 weekend with a typical race result.",
+    "type": "sentiment",
+    "language": "en",
+    "ground_truth": "neutral",
+    "metadata": {
+      "dataset": "f1_labeled_comments",
+      "source": "github"
+    }
+  },
+  {
+    "id": "qa_driver_000",
+    "text": "What team does Lewis Hamilton drive for?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "Mercedes",
+    "metadata": {
+      "category": "driver_info"
+    }
+  },
+  {
+    "id": "qa_driver_001",
+    "text": "What team does Max Verstappen drive for?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "Red Bull Racing",
+    "metadata": {
+      "category": "driver_info"
+    }
+  },
+  {
+    "id": "qa_driver_002",
+    "text": "What team does Charles Leclerc drive for?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "Ferrari",
+    "metadata": {
+      "category": "driver_info"
+    }
+  },
+  {
+    "id": "qa_driver_003",
+    "text": "What team does Sergio Pérez drive for?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "Red Bull Racing",
+    "metadata": {
+      "category": "driver_info"
+    }
+  },
+  {
+    "id": "qa_driver_004",
+    "text": "What team does George Russell drive for?",
+    "type": "knowledge",
+    "language": "en",
+    "ground_truth": "Mercedes",
+    "metadata": {
+      "category": "driver_info"
+    }
+  }
+]

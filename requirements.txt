@@ -1,0 +1,41 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# LLM and NLP
+openai==1.10.0
+anthropic==0.18.0
+sentence-transformers==2.3.1
+transformers==4.37.2
+torch==2.2.0
+
+# Data processing
+numpy==1.26.3
+pandas==2.1.4
+scipy==1.12.0
+scikit-learn==1.4.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+
+# Evaluation metrics
+nltk==3.8.1
+rouge-score==0.1.2
+bert-score==0.3.13
+
+# Reinforcement learning
+gym==0.26.2
+
+# Utilities
+tqdm==4.66.1
+wandb==0.16.2
+jupyter==1.0.0
+pytest==7.4.4
+
+# Arabic NLP
+camel-tools==1.5.2
+pyarabic==0.6.15

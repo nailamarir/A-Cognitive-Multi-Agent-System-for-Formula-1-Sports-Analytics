@@ -1,0 +1,93 @@
+# Experiment Configuration for AgentF1 Evaluation
+
+experiment:
+  name: "AgentF1_Full_Evaluation"
+  description: "Five ablation configurations for multilingual F1 Q&A"
+  output_dir: "results"
+  seed: 42
+
+# Dataset paths
+data:
+  train_queries: "data/train_queries.json"
+  test_queries: "data/test_queries.json"
+  knowledge_base: "data/knowledge_base.json"
+  arabic_sentiment: "data/arabic_f1_sentiment.json"
+
+# Model configurations
+models:
+  llm: "gpt-4-turbo"
+  embedding: "text-embedding-3-small"
+  temperature: 0.7
+  max_tokens: 500
+
+# Collaboration policy (Contextual Bandit)
+collaboration:
+  num_training_episodes: 200
+  batch_size: 32
+  learning_rate: 0.001
+  epsilon_init: 0.3
+  epsilon_decay: 0.995
+  epsilon_min: 0.05
+  replay_buffer_size: 10000
+
+# Reward function weights (Eq. 12)
+rewards:
+  beta_latency: 0.1  # Weight for latency penalty
+  gamma_hallucination: 0.5  # Weight for hallucination penalty
+
+# Hierarchical Planner
+planner:
+  min_capability_threshold: 0.3  # τ_min for agent capability
+
+# Critic-as-Teacher
+critic:
+  confidence_threshold: 0.7  # θ_critic
+  se_max: 2.3  # Maximum semantic entropy (log(10))
+  lambda_epistemic: 0.3  # Weight for epistemic loss (Eq. 20)
+  eta_calibration: 0.1  # Learning rate for recalibration (Eq. 19)
+  num_se_samples: 10  # Number of paraphrases for semantic entropy
+
+# Ablation configurations to run
+ablations:
+  - baseline
+  - rag_only
+  - multi_agent_fixed
+  - multi_agent_learned
+  - full_system
+
+# Metrics to compute
+metrics:
+  response_quality:
+    - sentiment_accuracy
+    - qa_accuracy
+    - factual_correctness
+
+  hallucination:
+    - hallucination_rate
+    - verification_precision
+    - verification_recall
+
+  planning:
+    - plan_completeness_rate
+    - average_plan_depth
+    - replanning_frequency
+
+  collaboration:
+    - delegation_frequency
+    - delegation_success_rate
+    - policy_entropy
+
+  calibration:
+    - expected_calibration_error
+
+  efficiency:
+    - average_latency
+    - tokens_per_query
+
+# Visualization settings
+visualization:
+  generate_plots: true
+  plot_formats:
+    - pdf
+    - png
+  dpi: 300
